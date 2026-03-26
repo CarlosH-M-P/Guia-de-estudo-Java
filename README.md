@@ -1,2 +1,2 @@
 # Guia-de-estudo-Java
-Esse é um guia que criei utilizando o notebooklm da google para me auxiliar durante as minhas sessões de estudo em Java
+Esse é um guia que criei utilizando o notebooklm da google para me auxiliar durante as minhas sessões de estudo em Java, meu objetivo com esse guia é obter o maximo de conhecimento possível sobre a linguagem java e melhorar tanto em questão de sintaxe quanto em questão de lógica e expandindo futuramente para integrações com API, Spring, sql dentre outras tecnologias relevantes
