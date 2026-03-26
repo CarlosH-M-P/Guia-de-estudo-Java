@@ -1,0 +1,45 @@
+# Guia-de-estudo-Java
+
+Este consolidado apresenta os fundamentos da Programação Orientada a Objetos (POO) em Java, integrando conceitos teóricos, práticos e regras de sintaxe extraídos das fontes.
+
+  Introdução e Filosofia da POO
+  
+ A Programação Orientada a Objetos (POO) surgiu como um paradigma para **aproximar o mundo digital do mundo real**, permitindo que programadores foquem em funcionalidades e objetos em vez de apenas detalhes técnicos de implementação. O conceito foi idealizado por **Alan Kay**, que propôs que sistemas deveriam funcionar como organismos vivos, onde cada "célula" (objeto) é autônoma e se comunica com as outras. Diferente da programação estruturada, que separa dados de procedimentos, a POO agrupa ambos em objetos, facilitando o gerenciamento de sistemas complexos. As seis principais vantagens da POO são resumidas pelo acrônimo **COMERNADA**: Confiabilidade, Oportunidade, Manutenibilidade, Extensibilidade, Reutilização e Naturalidade.
+
+  Os Pilares da POO e Conceitos Fundamentais
+*   **Encapsulamento:** Serve para proteger o meio interno de um objeto do acesso externo direto, ocultando detalhes de implementação e expondo apenas o necessário através de **interfaces**. Isso é feito tornando os atributos `private` e criando métodos **Getters** (para ler) e **Setters** (para modificar).
+*   **Herança:** Permite que uma classe (filha ou subclasse) herde atributos e métodos de outra classe (mãe ou superclasse) através da palavra-chave `extends`. Isso evita a repetição de código e permite a generalização de tipos.
+*   **Polimorfismo:** Significa "muitas formas" e ocorre quando um mesmo método tem comportamentos diferentes em classes distintas. No **polimorfismo de sobreposição (Override)**, a subclasse redefine um método herdado da superclasse para atender às suas necessidades específicas.
+*   **Interfaces e Classes Abstratas:** Uma **interface** define um "contrato" com assinaturas de métodos que as classes devem implementar, sem possuir atributos ou lógica interna. Já uma **classe abstrata** (marcada como `abstract`) serve como modelo, não podendo ser instanciada, mas podendo conter tanto métodos abstratos quanto métodos já implementados.
+
+  Sintaxe e Execução em Java
+Java é uma linguagem **fortemente tipada**, o que significa que todas as variáveis devem ter um tipo definido (como `int`, `String`, `float`, `boolean`) que não muda durante a execução. O código Java é compilado para **bytecode** (comando `javac`), que é então interpretado pela **JVM (Java Virtual Machine)**, tornando a linguagem independente de plataforma. Todo programa deve residir dentro de uma **classe**, e a execução começa obrigatoriamente pelo método `public static void main(String[] args)`.
+
+---
+
+  Glossário de Conceitos Principais
+
+*   **Atributo:** Variável que define as características ou o estado de um objeto dentro de uma classe.
+*   **Bytecode:** Código intermediário gerado após a compilação do Java que é lido pela JVM.
+*   **Casting:** Ato de converter um valor de um tipo de dado para outro (ex: de `double` para `int`).
+*   **Classe:** Um modelo, gabarito ou planta que descreve o comportamento e os estados de objetos de um determinado tipo.
+*   **Construtor:** Método especial com o mesmo nome da classe, executado automaticamente quando um objeto é instanciado para inicializar seus atributos.
+*   **Instância:** O processo de criar um objeto a partir de uma classe usando a palavra-chave `new`.
+*   **JVM (Java Virtual Machine):** Máquina virtual que interpreta o bytecode e gerencia recursos como memória e segurança.
+*   **Método:** Função ou procedimento definido dentro de uma classe que descreve uma ação ou comportamento do objeto.
+*   **Modificadores de Acesso:** Palavras-chave que definem a visibilidade de classes e membros: `public` (acesso total), `private` (somente na própria classe), `protected` (classe e subclasses/pacote) e `default` (somente no pacote).
+*   **Objeto:** Uma ocorrência ou exemplar concreto de uma classe, possuindo estados e comportamentos próprios.
+*   **Pacote (Package):** Forma de organizar classes e interfaces em diretórios para evitar conflitos de nomes.
+
+---
+
+   Conjunto de Prompts Reutilizáveis
+
+Estes prompts podem ser utilizados em ferramentas de IA para revisar e aprofundar os conhecimentos sobre POO em Java:
+
+1.  **Revisão de Pilares:** "Explique com um exemplo prático de um sistema de biblioteca como o **encapsulamento** e a **herança** poderiam ser aplicados usando classes Java."
+2.  **Prática de Sintaxe:** "Crie uma classe chamada `Produto` com atributos privados (`nome`, `preco`), um construtor que receba esses valores e métodos **Getters** e **Setters** seguindo as regras de sintaxe Java."
+3.  **Diferenciação Técnica:** "Qual é a diferença fundamental entre uma **Interface** e uma **Classe Abstrata** em Java? Dê um exemplo de quando usar cada uma."
+4.  **Simulação de Erros:** "Explique o que causa uma `NullPointerException` em Java e como o bloco `try-catch` pode ser usado para tratar exceções durante a execução de um programa."
+5.  **Desafio de Polimorfismo:** "Demonstre como o **polimorfismo de sobreposição** funciona criando uma superclasse `Veiculo` e duas subclasses, `Moto` e `Caminhao`, que redefinem o método `mover()`."
+6.  **Conceitos Teóricos:** "Resuma as vantagens do modelo **COMERNADA** da POO e explique por que a **naturalidade** é considerada um fator importante para programadores iniciantes."
